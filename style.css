@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: white;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Background animasi */
+body {
+    min-height: 100vh;
+    color: white;
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #ff7e5f, #feb47b);
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+}
+
+/* Animasi gerak */
+@keyframes bgMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.6);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo {
+    width:80px;
+    height: 80px;
+}
+
+.logo-area h1 {
+    font-size: 1.4rem;
+    text-align: right;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Content */
+.content {
+    background: rgba(0,0,0,0.6);
+    margin: 50px;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Video */
+.video-box video {
+    width: 50%;
+    margin-top: 10px;
+    border-radius: 10px;
+   align-items: center;
+}
+
+/* Contact icons */
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.icon {
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    text-align: left;
+    width: 90px;
+    transition: 0.3s;
+}
+
+.icon i {
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+.icon:hover {
+    background: orange;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+}
